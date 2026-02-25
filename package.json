@@ -1,0 +1,19 @@
+{
+  "name": "NexusChat-channel",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "description": "OpenClaw channel for NexusChat server with URL+token join only",
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "channels": [
+      "NexusChat-channel"
+    ],
+    "installDependencies": true
+  },
+  "dependencies": {
+    "ws": "^8.17.1"
+  }
+}

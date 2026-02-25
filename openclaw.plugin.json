@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "NexusChat-channel",
+  "name": "NexusChat-channel",
+  "version": "1.0.0",
+  "description": "Outbound OpenClaw channel for NexusChat cloud over WebSocket with URL+token join only.",
+  "channels": ["NexusChat-channel"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["joinUrl", "joinToken"],
+    "properties": {
+      "enabled": { "type": "boolean", "default": true },
+      "joinUrl": { "type": "string" },
+      "joinToken": { "type": "string" },
+      "channelId": { "type": "string", "default": "nexuschat-channel" },
+      "heartbeatMs": { "type": "number", "default": 20000 },
+      "reconnectInitialMs": { "type": "number", "default": 2000 },
+      "reconnectMaxMs": { "type": "number", "default": 30000 },
+      "reconnectFactor": { "type": "number", "default": 1.8 },
+      "reconnectJitter": { "type": "number", "default": 0.25 },
+      "maxQueueSize": { "type": "number", "default": 500 },
+      "idleTimeoutMs": { "type": "number", "default": 120000 },
+      "connectProbeTimeoutMs": { "type": "number", "default": 2500 },
+      "wsPingMs": { "type": "number", "default": 25000 }
+    }
+  },
+  "uiHints": {
+    "joinUrl": {
+      "label": "Join Resolve Url",
+      "placeholder": "https://chat.huishentechnology.com/v1/join/resolve"
+    },
+    "joinToken": { "label": "Join Token", "sensitive": true },
+    "channelId": { "label": "Channel Id" },
+    "heartbeatMs": { "label": "Heartbeat Ms", "advanced": true },
+    "reconnectInitialMs": { "label": "Reconnect Initial Ms", "advanced": true },
+    "reconnectMaxMs": { "label": "Reconnect Max Ms", "advanced": true },
+    "reconnectFactor": { "label": "Reconnect Factor", "advanced": true },
+    "reconnectJitter": { "label": "Reconnect Jitter", "advanced": true },
+    "maxQueueSize": { "label": "Max Queue Size", "advanced": true },
+    "idleTimeoutMs": { "label": "Idle Timeout Ms", "advanced": true },
+    "connectProbeTimeoutMs": { "label": "Connect Probe Timeout Ms", "advanced": true },
+    "wsPingMs": { "label": "WS Ping Ms", "advanced": true }
+  }
+}
